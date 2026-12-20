@@ -1,0 +1,12 @@
+@"
+node_modules/
+.next/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite-journal
+backups/
+dist/
+.DS_Store
+"@ | Set-Content .gitignore
